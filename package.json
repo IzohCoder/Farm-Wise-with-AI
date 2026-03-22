@@ -1,0 +1,33 @@
+{
+  "name": "ussd-farmer-registration",
+  "version": "1.0.0",
+  "description": "USSD Farmer Registration System using Africa's Talking API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": [
+    "ussd",
+    "africastalking",
+    "farmer",
+    "registration"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "africastalking": "^0.6.0",
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "nodemonConfig": {
+    "ignore": [
+      "farmers.json"
+    ]
+  }
+}
